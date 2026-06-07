@@ -2,12 +2,12 @@
 
 ## Home Page
 
-![Home Page](C:\Users\USER\gadget-store\screenshots\home.png)
+![Home Page](./screenshots/home.png)
 
 ## Products
 
-![Products](C:\Users\USER\gadget-store\screenshots\product.png)
+![Products](./screenshots/product.png)
 
 ## Cart
 
-![Cart](C:\Users\USER\gadget-store\screenshots\cart.png)
+![Cart](./screenshots/cart.png)
