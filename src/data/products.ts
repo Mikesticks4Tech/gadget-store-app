@@ -214,7 +214,7 @@ export const products: Product[] = [
       "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?q=80&w=1200&auto=format&fit=crop",
     description:
       "Step into another world. Standalone VR with inside-out tracking — no PC required. 2K per-eye display with 120Hz refresh.",
-    specs: [z
+    specs: [
       "2K per-eye display",
       "120Hz refresh rate",
       "Inside-out tracking",
