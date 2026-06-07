@@ -2,12 +2,12 @@
 
 ## Home Page
 
-![Home Page](./Screenshot 2026-06-07 053437.png)
+![Home Page](C:\Users\USER\gadget-store\screenshots\home.png)
 
 ## Products
 
-![Products](./screenshots/Screenshot 2026-06-07 053539.png)
+![Products](C:\Users\USER\gadget-store\screenshots\product.png)
 
 ## Cart
 
-![Cart](./screenshots/Screenshot 2026-06-07 053653.png)
+![Cart](C:\Users\USER\gadget-store\screenshots\cart.png)
